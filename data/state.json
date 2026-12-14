@@ -63,13 +63,21 @@
       "first_seen_at": "2026-11-10T00:19:13.066343Z",
       "person_id": "nancy-pelosi",
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
+    },
+    "20037991": {
+      "document_id": "20037991",
+      "filing_date": "2026-12-11",
+      "filing_year": 2026,
+      "first_seen_at": "2026-12-14T23:23:58.680266Z",
+      "person_id": "nancy-pelosi",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
     }
   },
   "initialized": true,
   "schema_version": 1,
   "sources": {
-    "2025": "Fri, 11 Dec 2026 14:09:30 GMT",
-    "2026": "Fri, 11 Dec 2026 14:09:30 GMT"
+    "2025": "Mon, 14 Dec 2026 14:01:01 GMT",
+    "2026": "Mon, 14 Dec 2026 14:01:01 GMT"
   },
-  "updated_at": "2026-12-13T14:58:53.971166Z"
+  "updated_at": "2026-12-14T23:23:58.680266Z"
 }
